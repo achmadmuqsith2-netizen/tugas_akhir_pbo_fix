@@ -94,7 +94,7 @@ $belum = $stmtBelum->fetchColumn();
 
         <h1>Taskify</h1>
 
-        <p>Kelola tugasmu dengan lebih mudah.</p>
+        <p>Ayo Kelola Tugasmu Dengan Lebih Mudah.</p>
 
         <div class="user-info">
 
